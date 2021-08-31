@@ -1,5 +1,3 @@
-# List of Test Cases
-
 | ID  | Name                                 | Description                                                                     | Requirement ID |
 | :-: | ------------------------------------ | ------------------------------------------------------------------------------- | :------------: |
 | A1  | testInitialCoffeeMaker()             | Test recipeBook and inventory of new CoffeeMaker                                |                |
