@@ -28,7 +28,7 @@
 | D4  | testAddInvalidChocolateInventory()   | Test adding inventory with invalid unit of chocolate                            |       5        |
 | D5  | testUseIngredients()                 | Test using ingredients from a recipe                                            |       7        |
 
-Test Case ID
+Test Case IDs are related to where they should be.
 
 - A -> CoffeeMakerTest
 - B -> RecipeBookTest
