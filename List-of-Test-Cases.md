@@ -32,7 +32,7 @@
 
 Test Case ID
 
-- A -> CoffeeMaker
-- B -> RecipeBook
-- C -> Recipe
-- D -> Inventory
+- A -> CoffeeMakerTest
+- B -> RecipeBookTest
+- C -> RecipeTest
+- D -> InventoryTest
