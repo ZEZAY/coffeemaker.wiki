@@ -27,6 +27,7 @@
 | D3  | testAddInvalidMilkInventory()        | Test adding inventory with invalid unit of milk                                 |       5        |
 | D4  | testAddInvalidChocolateInventory()   | Test adding inventory with invalid unit of chocolate                            |       5        |
 | D5  | testUseIngredients()                 | Test using ingredients from a recipe                                            |       7        |
+| D6  | testCheckEnoughIngredients()         | Test setting inventory's ingredients                                            |       7        |
 
 Test Case IDs are related to where they should be.
 
